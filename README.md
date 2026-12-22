@@ -22,7 +22,7 @@ Necesitas Bash, curl, Python 3 y las utilidades de GNU coreutils. Ejecuta en una
 curl -fsSL https://raw.githubusercontent.com/TwistedGrimTV12/agentes-local-releases/main/install.sh | bash
 ```
 
-El [script de Linux](install.sh) conserva el archivo si ya existe. Para abrir la aplicación, ejecuta lo siguiente.
+Busca **Agentes Local** en el menú de aplicaciones. Si ya tienes la última versión en `~/agentes-local.AppImage`, repite el comando para añadir el acceso y su icono. El [script de Linux](install.sh) conserva el archivo existente y verifica su SHA-256 antes de extraer el icono. También puedes abrir la app desde la terminal.
 
 ```bash
 ~/agentes-local.AppImage
